@@ -3,7 +3,7 @@ package aoc
 import java.io.File
 import java.util.*
 
-const val DAY = 5
+const val DAY = 1
 const val YEAR = 2026
 
 const val useCurrentDay = false
@@ -20,7 +20,7 @@ fun main() {
 
     var startTime = System.nanoTime()
 
-    val input = File("src/main/resources/aoc/year25/day${currentDay}_input.txt").readLines()
+    val input = File("src/main/resources/aoc/year$currentYear/day${currentDay}_input.txt").readLines()
 
     val day1Result = if (day is KtDay) day.part1(input) else (day as Day).part1(input.stream())
     println("Part1: $day1Result")
